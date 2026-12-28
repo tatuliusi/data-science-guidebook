@@ -35,7 +35,7 @@ pip install -r requirements.txt
 data-science-guidebook/
 ├── data/           # raw and processed datasets (not tracked by git)
 ├── notebooks/      # Jupyter notebooks with worked examples
-├── src/            # reusable source code and utilities
+├── data-science/   # course study materials and curated links
 └── README.md
 ```
 
